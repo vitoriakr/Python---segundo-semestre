@@ -1,0 +1,5 @@
+titulo;genero;ano
+Interestelar;Ficção Científica;2014
+Parasita;Drama;2019
+Toy Story;Animação;1995
+Oppenheimer;Drama;2023
