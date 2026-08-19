@@ -1,0 +1,17 @@
+[
+    {
+        "id":1,
+        "nome":4500,
+        "cargo":"Analista"
+    },
+    {
+        "id":2,
+        "nome":6200,
+        "cargo":"Desenvolvedor"
+    },
+    {
+        "id":3,
+        "nome":9500,
+        "cargo":"CGerente"
+    }
+]
